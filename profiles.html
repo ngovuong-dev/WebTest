@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Profiles</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #eef2f7;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.08);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 16px;
+        }
+        .profile-card {
+            background: #fafafa;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 16px;
+            text-align: center;
+        }
+        .profile-photo {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #007bff;
+            margin-bottom: 10px;
+        }
+        .profile-name {
+            font-size: 1.2rem;
+            margin: 8px 0 4px;
+            color: #0056b3;
+        }
+        .profile-role {
+            color: #555;
+            margin-bottom: 10px;
+        }
+        .profile-bio {
+            font-size: 0.95rem;
+            color: #444;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            color: #007bff;
+            border: 1px solid #007bff;
+            padding: 8px 14px;
+            border-radius: 6px;
+        }
+        .back-link:hover {
+            background: #007bff;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Profiles</h1>
+        <p>Danh sách thành viên.</p>
+        <div class="grid">
+            <div class="profile-card">
+                <img class="profile-photo" src="https://i.pravatar.cc/150?img=8" alt="Ảnh đại diện">
+                <div class="profile-name">Nguyễn Văn A</div>
+                <div class="profile-role">Developer</div>
+                <div class="profile-bio">Thích lập trình web, React, và tối ưu hiệu năng.</div>
+            </div>
+            <div class="profile-card">
+                <img class="profile-photo" src="https://i.pravatar.cc/150?img=12" alt="Ảnh đại diện">
+                <div class="profile-name">Trần Thị B</div>
+                <div class="profile-role">Designer</div>
+                <div class="profile-bio">Đam mê thiết kế UI/UX và trải nghiệm người dùng.</div>
+            </div>
+            <div class="profile-card">
+                <img class="profile-photo" src="https://i.pravatar.cc/150?img=15" alt="Ảnh đại diện">
+                <div class="profile-name">Lê Văn C</div>
+                <div class="profile-role">Tester</div>
+                <div class="profile-bio">Chuyên đảm bảo chất lượng phần mềm, tự động hóa kiểm thử.</div>
+            </div>
+        </div>
+        <a class="back-link" href="index.html">Trở về Trang Chủ</a>
+    </div>
+</body>
+</html>
